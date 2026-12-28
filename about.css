@@ -9,6 +9,12 @@ svg {
 }
 
 /* Nav Starting */
+header{
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background-color: white;
+}
 .nav-bar {
     text-align: center;
     margin-top: 2px;
